@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Economías del Pacífico: racismo estructural y desigualdades</title>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+<svg id="mapa" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mapa isométrico del suroccidente de Colombia con Tumaco, Ipiales y la frontera con Ecuador">
+  <defs>
+    <pattern id="w" width="48" height="28" patternUnits="userSpaceOnUse"><path d="M0 18q12-16 24 0t24 0" fill="none" stroke="#6fe0d6" stroke-width="3"/><animateTransform attributeName="patternTransform" type="translate" from="0 0" to="48 0" dur="6s" repeatCount="indefinite"/></pattern>
+    <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#4fae4f"/><stop offset=".45" stop-color="#a6d45a"/><stop offset="1" stop-color="#ebc766"/></linearGradient>
+    <path id="co" d="M600-40C590 120 560 240 520 340C480 430 450 500 420 580L370 660L1700 745V-40Z"/>
+    <path id="ec" d="M370 660L1700 745V980H320Z"/>
+    <path id="rd" d="M430 565C560 470 720 560 860 525S1040 600 1100 640"/>
+    <pattern id="ecp" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="14" height="28" fill="#e76f51" opacity=".4"/></pattern>
+  </defs>
+  <rect x="-3000" y="-3000" width="8000" height="8000" fill="#0b7a8f"/>
+  <rect x="-3000" y="-3000" width="8000" height="8000" fill="url(#w)" opacity=".55"/>
+  <use href="#co" fill="none" stroke="#7fe8dc" stroke-width="90" opacity=".22"/>
+  <use href="#co" fill="none" stroke="#a8f2e6" stroke-width="44" opacity=".4"/>
+  <use href="#ec" fill="none" stroke="#a8f2e6" stroke-width="44" opacity=".4"/>
+  <use href="#co" y="36" fill="#276b3a" stroke="#12303a" stroke-width="5"/>
+  <use href="#ec" y="36" fill="#8f3a22" stroke="#12303a" stroke-width="5"/>
+  <use href="#co" fill="url(#g1)" stroke="#12303a" stroke-width="6" stroke-linejoin="round"/>
+  <use href="#ec" fill="#f4a261" stroke="#12303a" stroke-width="6" stroke-linejoin="round"/>
+  <use href="#ec" fill="url(#ecp)"/>
+  <path d="M1000 600C850 540 640 640 470 592" fill="none" stroke="#12303a" stroke-width="20" stroke-linecap="round"/>
+  <path d="M1000 600C850 540 640 640 470 592" fill="none" stroke="#4fd8d0" stroke-width="11" stroke-linecap="round"/>
+  <g id="mt" stroke="#12303a" stroke-width="5" stroke-linejoin="round"></g>
+  <use href="#rd" fill="none" stroke="#12303a" stroke-width="16" stroke-linecap="round"/>
+  <use href="#rd" fill="none" stroke="#ffd86b" stroke-width="7" stroke-dasharray="18 14" stroke-linecap="round"/>
+  <text font-size="40" text-anchor="middle">🚚<animateMotion dur="18s" repeatCount="indefinite"><mpath href="#rd"/></animateMotion></text>
+  <g id="palm" font-size="40" text-anchor="middle"></g>
+  <path d="M370 660L1700 745" stroke="#e8553d" stroke-width="8" stroke-dasharray="22 14" fill="none"/>
+  <text x="640" y="672" font-family="Nunito" font-weight="700" font-size="26" fill="#e8553d" stroke="#fff3d6" stroke-width="5" paint-order="stroke" transform="rotate(3.7 640 672)">frontera con Ecuador</text>
+  <text x="1180" y="120" font-family="Lilita One" font-size="78" fill="#12303a" opacity=".4">COLOMBIA</text>
+  <text x="470" y="815" font-family="Lilita One" font-size="70" fill="#fff3d6" stroke="#12303a" stroke-width="9" paint-order="stroke" transform="rotate(3.7 470 815)">ECUADOR</text>
+  <text x="1190" y="724" font-size="40">🌉</text>
+  <g><rect x="1090" y="768" width="120" height="38" rx="19" fill="#fff3d6" stroke="#12303a" stroke-width="4"/><text x="1150" y="796" text-anchor="middle" font-family="Nunito" font-weight="700" font-size="22" fill="#12303a">Tulcán</text></g>
+  <circle cx="180" cy="740" r="52" fill="#f2a900" stroke="#12303a" stroke-width="6"/>
+  <circle cx="180" cy="740" r="80" fill="none" stroke="#f2a900" stroke-width="24" stroke-dasharray="9 15" opacity=".9"/>
+  <text x="24" y="880" font-family="Lilita One" font-size="48" fill="#fff3d6" stroke="#12303a" stroke-width="9" paint-order="stroke">Océano Pacífico</text>
+  <text class="bob" x="150" y="470" font-size="110">🐋</text>
+  <text class="bob" x="90" y="590" font-size="52" style="animation-delay:-1s">🛶</text>
+  <text class="bob" x="250" y="660" font-size="44" style="animation-delay:-2s">🐢</text>
+  <text class="bob" x="40" y="380" font-size="40" style="animation-delay:-.6s">🐟</text>
+  <g id="pts"></g>
+  <g id="icons"></g>
+</svg>
+
+<div id="cs"><svg id="cv" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mapa caricaturizado de la ciudad"></svg></div>
+
+<header class="title"><h1><span class="t1">Economías del Pacífico</span><span class="t2">Racismo estructural y desigualdades</span></h1><p>De Tumaco, en el litoral, a Ipiales, en la frontera con Ecuador: de qué vive la gente y cómo el racismo estructural marca sus oportunidades. Toca Tumaco o Ipiales.</p>
+  <p class="autores"><span>Una infografía de</span> Andrés Arbeláez Morales, Juan David Ospina Almansa, Andrea Juliana Martínez Rodrigues y Emmanuel Castaño Vallejo</p></header>
+<nav class="topnav" aria-label="Secciones generales"><button id="btnCred">👥 Créditos y fuentes</button></nav>
+
+<section class="sheet" id="sheet" aria-live="polite">
+  <h2 id="cn"></h2><p id="cd"></p>
+  <div class="bar"><button id="back">Volver al mapa</button><button id="music"></button></div>
+  <div class="item" id="item" hidden><h3 id="it"></h3><p id="ix"></p></div>
+</section>
+<div id="peg" hidden aria-hidden="true">🧍</div>
+<div id="sv" hidden role="dialog" aria-modal="true" aria-label="Vista de la calle">
+  <div class="svbar"><strong id="svt"></strong><button id="svx">Cerrar ✕</button></div>
+  <iframe id="svf" title="Street View" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <p class="svn">Si aparece “sin imágenes”, Google todavía no tiene fotos de ese punto.</p>
+</div>
+<div id="av" hidden role="dialog" aria-modal="true" aria-label="Reproductor audiovisual">
+  <div class="avbar"><strong id="avt">Audiovisual</strong><button id="avx">Cerrar ✕</button></div>
+  <video id="avv" controls playsinline preload="none" hidden></video>
+  <div id="avemb"></div>
+</div>
+<div id="analisis" hidden role="dialog" aria-modal="true" aria-label="Análisis entre las dos">
+  <div class="stbar"><strong>⚖️ Análisis entre las dos</strong><button id="anx">Cerrar ✕</button></div>
+  <div id="anbody" class="stbody"></div>
+</div>
+<div id="datos" hidden role="dialog" aria-modal="true" aria-label="Datos y contexto">
+  <div class="stbar"><strong>📊 Datos y contexto</strong><button id="stx">Cerrar ✕</button></div>
+  <div id="stbody" class="stbody"></div>
+</div>
+<div id="memoria" hidden role="dialog" aria-modal="true" aria-label="Memoria del aula">
+  <div class="stbar"><strong>🎙️ Memoria del aula</strong><button id="memx">Cerrar ✕</button></div>
+  <div id="membody" class="stbody"></div>
+</div>
+<div id="creditos" hidden role="dialog" aria-modal="true" aria-label="Créditos y fuentes">
+  <div class="stbar"><strong>👥 Créditos y fuentes</strong><button id="crx">Cerrar ✕</button></div>
+  <div id="crbody" class="stbody"></div>
+</div>
+<audio id="aud" preload="auto"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
